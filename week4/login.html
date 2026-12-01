@@ -1,0 +1,95 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Login | Tubao National High School</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body class="login-body">
+
+    <div class="login-container">
+
+        <div class="login-header">
+
+            <img src="images/logo.jpg" alt="TNHS Logo">
+
+            <h2>TUBAO NATIONAL HIGH SCHOOL</h2>
+
+            <p>Campus Notice Portal</p>
+
+        </div>
+
+
+        <form id="loginForm">
+
+            <h3>Welcome Back!</h3>
+
+            <p class="login-subtitle">
+                Please log in to your account.
+            </p>
+
+
+            <label for="username">Username</label>
+
+            <input
+                type="text"
+                id="username"
+                placeholder="Enter your username"
+                autocomplete="username"
+                required
+            >
+
+
+            <label for="password">Password</label>
+
+            <div class="password-wrapper">
+
+                <input
+                    type="password"
+                    id="password"
+                    placeholder="Enter your password"
+                    autocomplete="current-password"
+                    required
+                >
+
+                <button type="button" id="togglePassword">
+                    Show
+                </button>
+
+            </div>
+
+
+            <p id="loginMessage" class="login-message" aria-live="polite"></p>
+
+
+            <button type="submit" class="login-btn">
+                LOGIN
+            </button>
+
+
+            <a href="homepage.html" class="back-home">
+                ← Back to Homepage
+            </a>
+
+        </form>
+
+
+        <p class="login-footer">
+            © 2026 Tubao National High School
+        </p>
+
+    </div>
+
+
+    <script src="js/script.js"></script>
+
+</body>
+</html>
